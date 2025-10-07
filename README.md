@@ -1,1 +1,1 @@
-"# NodeTS-Template" 
+# NodeTS-Template
